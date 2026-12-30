@@ -135,3 +135,7 @@
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=000000" alt="GSAP" />
 </div>
+
+<img src="https://profileforge-one.vercel.app/api/widgets/divider?style=wave&theme=midnight" alt="" width="100%" />
+
+![Dev-Shivam-05-Aaziko × Dev-Shivam-05](https://profileforge-one.vercel.app/api/widgets/duo?a=Dev-Shivam-05-Aaziko&b=Dev-Shivam-05)
